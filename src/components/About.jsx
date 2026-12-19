@@ -100,8 +100,12 @@ const About = () => {
 
                 {/* Right Content  */}
                 <div>
-                    <motion.p initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.7 }} className="text-lg leading-8 text-gray-300">I'm Adeleke Damilare Emmanuel, a Full Stack Web Developer passionate about building modern digital experiences and solving problems through technology</motion.p>
-                    <motion.p initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.1, duration: 0.7 }} className="mt-6 leading-7 text-gray-400">My main stack is MongoDB, Express, React and Node.js. I enjoy working across the entire development process, from designing interfaces and building APIs to managing databases and connecting everything together.</motion.p>
+                    <motion.p initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.7 }} className="text-lg leading-8 text-gray-300">
+                        I'm Adeleke Damilare Emmanuel, a Full Stack Web Developer passionate about building modern digital experiences and solving problems through technology
+                    </motion.p>
+                    <motion.p initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.1, duration: 0.7 }} className="mt-6 leading-7 text-gray-400">
+                        My main stack is MongoDB, Express, React and Node.js. I enjoy working across the entire development process, from designing interfaces and building APIs to managing databases and connecting everything together.
+                    </motion.p>
                     <motion.a href="#projects" initial={{ opacity: 0, y: 20 }}  whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.2, duration: 0.6 }} whileHover={{ x: 6 }} className="group mt-8 inline-flex items-center gap-2 font-semibold text-[#4cc9f0]">
                         Explore my work
                         <HiArrowUpRight className="transition-transform duration-300 group-hover:-translate-y-1 group-hover:translate-x-1" />

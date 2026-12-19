@@ -64,12 +64,14 @@ const Hero = () => {
                 {/* Animated Title */}
                 <div className="mt-5 flex flex-wrap gap-x-3 gap-y-1 overflow-hidden text-3xl font-semibold leading-tight text-gray-300 sm:text-4xl lg:text-5xl">
                     {titleWords.map((word, index) => (
-                        <motion.span key={word} initial={{ opacity: 0, y: 50 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.35 + index * 0.1, ease: [0.22, 1, 0.36, 1] }} >{word}</motion.span>
+                        <motion.span key={word} initial={{ opacity: 0, y: 50 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.35 + index * 0.1, ease: [0.22, 1, 0.36, 1] }} >
+                            {word}
+                        </motion.span>
                     ))}
                 </div>
 
                 {/* Description */}
-                <motion.p initial={{ opacity: 0, y: 25 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, delay: 0.8 }} className="mt-7 max-w-2xl text-base leading-7 text-gray-400 sm:text-lg" >
+                <motion.p initial={{ opacity: 0, y: 25 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, delay: 0.8 }} className="mt-7 max-w-2xl text-base leading-7 text-gray-400 sm:text-lg">
                     I design and develop modern, responsive and scalable web applications using the MERN stack, turning ideas into products people can actually use.
                 </motion.p>
 
@@ -79,14 +81,20 @@ const Hero = () => {
                         View My Work
                         <HiArrowUpRight className="transition-transform duration-300 group-hover:-translate-y-1 group-hover:translate-x-1" />
                     </motion.a>
-                    <motion.a href="#contact" whileHover={{ scale: 1.04 }} whileTap={{ scale: 0.97 }} className="flex items-center gap-3 rounded-full border border-white/10 px-7 py-3.5 font-semibold text-white transition hover:border-[#4cc9f0] hover:text-[#4cc9f0]">Let's Talk</motion.a>
+                    <motion.a href="#contact" whileHover={{ scale: 1.04 }} whileTap={{ scale: 0.97 }} className="flex items-center gap-3 rounded-full border border-white/10 px-7 py-3.5 font-semibold text-white transition hover:border-[#4cc9f0] hover:text-[#4cc9f0]">
+                        Let's Talk
+                    </motion.a>
                 </motion.div>
 
                 {/* Socials */}
                 <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.7, delay: 1.2 }} className="mt-10 flex items-center gap-4">
                     <span className='text-xs uppercase tracking-widest text-gray-600'>Find me on</span>
-                    <a href="https://github.com/Adecashy" target="_blank" rel="noopener noreferrer" aria-label='GitHub' className="text-gray-500 transition hover:-translate-y-1 hover:text-[#4cc9f0]"><FaGithub className='text-xl' /></a>
-                    <a href="https://ng.linkedin.com/in/damilare-adeleke-5363133a6" target="_blank" rel="noopener noreferrer" aria-label='LinkedIn' className="text-gray-500 transition hover:-translate-y-1 hover:text-[#4cc9f0]"><FaLinkedin className='text-xl' /></a>
+                    <a href="https://github.com/Adecashy" target="_blank" rel="noopener noreferrer" aria-label='GitHub' className="text-gray-500 transition hover:-translate-y-1 hover:text-[#4cc9f0]">
+                        <FaGithub className='text-xl' />
+                    </a>
+                    <a href="https://ng.linkedin.com/in/damilare-adeleke-5363133a6" target="_blank" rel="noopener noreferrer" aria-label='LinkedIn' className="text-gray-500 transition hover:-translate-y-1 hover:text-[#4cc9f0]">
+                        <FaLinkedin className='text-xl' />
+                    </a>
                 </motion.div>
             </div>
             
