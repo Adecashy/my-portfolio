@@ -38,15 +38,20 @@ const Contact = () => {
 
             console.log("Backend response:", data);
 
-            if (!response.ok) {
+            if (!response.ok || !data.success) {
                 throw new Error(data.message || "Something went wrong");
             }
 
             await new Promise((resolve) => setTimeout(resolve, 1000))
+            
+            if (data.emailSent === false) {
+                toast.warning("Your message was received, but email notification failed.")
+            } else {
+                toast.success("Message sent successfully", {
+                    description: "Thanks for reaching out. I'll get back to you soon."
+                })
+            }
 
-            toast.success("Message sent successfully", {
-                description: "Thanks for reaching out. I'll get back to you soon."
-            })
 
             setformData({
                 name: "",
